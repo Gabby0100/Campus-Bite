@@ -1,0 +1,27 @@
+:root{--bg:#f2f5ef;--surface:#fff;--ink:#16241b;--muted:#5c6b61;--green:#0f5132;--gold:#f2b705;--line:#d9e0d6;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1511;--surface:#16211a;--ink:#eaf1ea;--muted:#9bab9f;--green:#2f7a52;--line:#26352b;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px 16px 80px}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 0 16px}
+header small{color:var(--muted)}
+h1{font-size:28px;font-weight:800;margin:0;letter-spacing:-.02em}
+h2{font-size:18px;font-weight:600;margin:24px 0 8px}
+.wallet{background:var(--green);color:#fff;border-radius:14px;padding:14px 16px}
+.wallet b{font-size:26px;font-weight:800;display:block}
+.wallet small{opacity:.8}
+.topup{display:flex;gap:8px;margin-top:10px}
+input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;background:var(--gold);color:#1b1500}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);padding:6px 12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.n{font-weight:600}.m{color:var(--muted);font-size:14px}
+.qty{display:flex;align-items:center;gap:8px}
+.sum{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sum div{display:flex;justify-content:space-between;padding:2px 0}
+.sum .t{font-weight:800;font-size:18px;border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+.sum button{width:100%;margin-top:10px}
+.empty{color:var(--muted);padding:8px 0}
+#toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:688px;margin:0 auto;padding:12px 14px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600}
+#toast.bad{background:var(--bad);color:#fff}
